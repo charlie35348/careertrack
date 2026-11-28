@@ -1,4 +1,5 @@
 import {updatedashboard} from "./dashboard.js";
+import { getusers } from "./apipractice.js";
 
 const form = document.querySelector('#applicationform');
 const company=document.querySelector('#company');
@@ -10,7 +11,7 @@ const applicationtable=document.querySelector('#applicationtable');
 const savedapplication = localStorage.getItem("careertrackapplications")
 
 
-
+getusers();
 let applications;
 if(savedapplication){
     applications=JSON.parse(savedapplication);
