@@ -11,7 +11,7 @@
     <p>CareerTrack is a platform that helps users organise and monitor their job applications, interviews, and career 
         opportunities in one place. It allows users to track application progress and manage their job search more 
         effectively.</p><br><br>
-    <h2 class="mini-box">Dashboard of applications status</h2>
+    <h3 class="mini-box">Dashboard of applications status</h3>
     
 <section class="dashboard-cards">
     <div class="card">
@@ -38,37 +38,37 @@
         <label for="jobRole">Job Role (💼):</label>
         <input type="text" id="jobRole" name="jobRole" placeholder="e.g. Software Engineer" required><br><br>
         <label for="salary">Annual Salary(£):</label>
-        <input type="number" id="salary" name="salary" min="0" max="1000000" placeholder="e.g. 50000"><br><br>
+        <input type="number" id="salary" name="salary" min="0" max="1000000" placeholder="e.g. 50000" required><br><br>
         <label type="text" for="location">Location (📍):</label>
         <input type="text" id="location" name="location" placeholder="e.g. London" required><br><br>
         <label type="url" for="jobLink">Job Vacancy URL (🔗):</label>
         <input type="url" id="jobLink" name="jobLink" placeholder="e.g. https://www.example.com/job"><br><br>
         <label type="date" for="dateApplied">Date Applied (📅):</label>
-        <input type="date" id="dateApplied" name="dateApplied" required><br><br>
+        <input class="date"type="date" id="dateApplied" name="dateApplied" required><br><br>
         <label for="status">Status (📊):</label>
-        <select id="status" name="status">
+        <div class="mobilestat"><select id="status" name="status" required>
             <option value="Applied">Applied</option>
             <option value="Interview">Interview</option>
             <option value="Offer">Offer</option>
             <option value="Rejected">Rejected</option>
-        </select><br><br>
+        </select></div><br><br>
         <button type="submit">Add Application</button></fieldset></form>
     <h3 class="mini-box">My Applications</h3>
     <div class="search-box"><input id="searchinput" type="text" placeholder="Search by company name or job role "><br>
     </div><br>
-    <div><select id="statfilter">
+    <div class="mobilestat"><select id="statfilter">
         <option value="All">All Applications</option>
         <option value="Interview">Interview</option>
         <option value="Offer">Offer</option>
         <option value="Applied">Applied</option>
         <option value="Rejected">Rejected</option>
     </select> </div><br>
-    <div><select id="sortBy">
+    <div class="mobilestat"><select id="sortBy">
     <option value="default">Default Order</option>
     <option value="salaryHigh">Salary: High to Low</option>
     <option value="salaryLow">Salary: Low to High</option>
     <option value="companyAZ">Company: A to Z</option>
-</select> </div><br>
+</select></div><br>
     <table border="1"><thead>
         <tr>
             <th>Company</th>
