@@ -17,13 +17,16 @@ The project was developed to demonstrate practical front-end development skills,
 ![CareerTrack Dashboard](screenshots/dashboard.png)
 
 ### Application Management
-![Application Management](screenshots/applications.png)
+![Application Management](screenshots/applicationtable.png)
 
 ### Add Application Form
 ![Add Application Form](screenshots/add-application.png)
 
 ### Mobile Responsive View
-![CareerTrack Mobile View](screenshots/mobile-view.png)
+![CareerTrack Mobile View-1](screenshots/mobile-view1.jpeg)
+
+
+![CareerTrack Mobile View-2](screenshots/mobile-view2.jpeg)
 
 ## Features
 
